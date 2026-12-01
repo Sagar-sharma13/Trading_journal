@@ -1,1 +1,2 @@
-# Trading_journal
+# Trading_journal 
+This journal will help you to log your trade and maintain your trade journal. It helps user to shift from conventional method to digital method without requiring the use of notebook.
